@@ -1,0 +1,407 @@
+canonical_identifier: bkk:krp/KR3ef024/v1
+canonical_location: https://kanripo.org/bkk/KR3ef024/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 傷寒論匯注精華
+  identifiers:
+    krp: KR3ef024
+  tags:
+    kr-categories: KR3ef
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ef024.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3ef024_001.yaml, hash: 'sha256:0f2c73c7d1609f61947f742fce5a2af8fa5b4a6c7609f85a6113cad5cc15aa36'}
+  - {seq: 2, filename: KR3ef024_002.yaml, hash: 'sha256:ac29c99b752a2edeaff11ef2a0cfb7de044c72a5e121ff9251089e456cefecc3'}
+  - {seq: 3, filename: KR3ef024_003.yaml, hash: 'sha256:eda0809977a17b70da96a8f5d41c153c2b5e3d8ff1dc82dfa7e55d45640306c7'}
+  - {seq: 4, filename: KR3ef024_004.yaml, hash: 'sha256:38e177da8b14041a57cc2a8332db8e00ade62853822b5d91b705cad7e93e82ca'}
+  - {seq: 5, filename: KR3ef024_005.yaml, hash: 'sha256:dabae0ebcd848fbb319f8ee913184849c8a9327e47dcb72a20be2b5e7b4b6fa2'}
+  - {seq: 6, filename: KR3ef024_006.yaml, hash: 'sha256:56840fab8b404b0f6536820d49e36ab5a3faaaec58cb136d158e44af6d0b1f60'}
+  - {seq: 7, filename: KR3ef024_007.yaml, hash: 'sha256:dd4105b1e49bba268e09f94a64f816eafcbda6be18578dd35e6bab4dae1a8e38'}
+  - {seq: 8, filename: KR3ef024_008.yaml, hash: 'sha256:fa05b2b37924c501a70f58240669961a634d6354bdd1d2adba3e224e2d941f96'}
+  - {seq: 9, filename: KR3ef024_009.yaml, hash: 'sha256:e0ad6f437c5de806d87c45ecfd01d2067201b5cc09e44dda83a0c4bec6c20df7'}
+  - {seq: 10, filename: KR3ef024_010.yaml, hash: 'sha256:2e69329a5c0cd1f9fac5b92e7f025cc9b34f6fa9d5fc01ee92cb40bc59430785'}
+  - {seq: 11, filename: KR3ef024_011.yaml, hash: 'sha256:0417f061ffb156c0a0fa75525b85a94f1ab6e36571c3d570901cf479a7234fc8'}
+  - {seq: 12, filename: KR3ef024_012.yaml, hash: 'sha256:48beeec60bc7f2b8e4fe43ceb37080102dca0fc9d06aea4eec450b1ab16a6ca2'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ef024_001.markers.yaml, hash: 'sha256:68cb62bba3ebb919bac5240a20c8ea2340fb215fb675a43cbc1e23ad0ba056aa'}
+  - {seq: 2, role: markers, filename: assets/KR3ef024_002.markers.yaml, hash: 'sha256:517f39ace60ac03f76beac60632c7c50c13dede12d418f2a39c369026f83f2b6'}
+  - {seq: 3, role: markers, filename: assets/KR3ef024_003.markers.yaml, hash: 'sha256:051990fef4e56223964f8b3050dd5ba19b942298b040e7868e80be97d3702f2a'}
+  - {seq: 4, role: markers, filename: assets/KR3ef024_004.markers.yaml, hash: 'sha256:0b00e5867558e71eb3953c3b9db029aa28c8c569979638a74537a9dbd309cb2c'}
+  - {seq: 5, role: markers, filename: assets/KR3ef024_005.markers.yaml, hash: 'sha256:813e0bb92f53697441acbdd75c2b9bdfd2b51d70209a349ab896b59baac92043'}
+  - {seq: 7, role: markers, filename: assets/KR3ef024_007.markers.yaml, hash: 'sha256:42bca813a1275e4010bd54798405935737fd0823ca945599d3e6039a7ee004eb'}
+  - {seq: 8, role: markers, filename: assets/KR3ef024_008.markers.yaml, hash: 'sha256:646ef34890a6c299edcaf69243dbfeabe8b98bd45a950b6d9d809db5531cdad6'}
+  - {seq: 9, role: markers, filename: assets/KR3ef024_009.markers.yaml, hash: 'sha256:c252d52c018f63448fcf357a72a7cafed0f5fa59875645061d04b12281d23659'}
+  - {seq: 10, role: markers, filename: assets/KR3ef024_010.markers.yaml, hash: 'sha256:cbe23f9fd0f6b1317519b0fb8e7bc3e50ce8b941d800e530b460c36af95876e1'}
+  - {seq: 11, role: markers, filename: assets/KR3ef024_011.markers.yaml, hash: 'sha256:baa30330c9874fdeadb5fd0f39a58db0e85a1eb810853205e3e20b8c319077a5'}
+  - {seq: 12, role: markers, filename: assets/KR3ef024_012.markers.yaml, hash: 'sha256:45aa8f712e1e9f67d7b513fb7a7db8358b2d0bf47e6123ef2c7aaa31ff8cb680'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3ef024_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 451
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ef024_jc_NaN-d3.h1s1
+    span:
+    - body
+    - 0
+    - 6059
+  label: 卷首
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ef024_jc_NaN-d3d2
+    span:
+    - body
+    - 2
+    - 378
+  label: 述學醫之原起
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ef024_jc_NaN-d3d3
+    span:
+    - body
+    - 378
+    - 860
+  label: 述匯是書之原起
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ef024_jc_NaN-d3d4
+    span:
+    - body
+    - 860
+    - 1315
+  label: 述匯注編次已經兩易
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ef024_jc_NaN-d3d5
+    span:
+    - body
+    - 1315
+    - 1929
+  label: 論傷寒之傷字與中風之中字俱宜作受字或感字解
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ef024_jc_NaN-d3d6
+    span:
+    - body
+    - 1929
+    - 2213
+  label: 自序
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ef024_jc_NaN-d3d7
+    span:
+    - body
+    - 2213
+    - 2947
+  label: 錄張隱菴先生序例
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ef024_jc_NaN-d3d8
+    span:
+    - body
+    - 2947
+    - 3397
+  label: 節錄喻嘉言先生尚論傷寒論大意
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ef024_jc_NaN-d3d9
+    span:
+    - body
+    - 3397
+    - 3739
+  label: 節錄陳修園先生序
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ef024_jc_NaN-d3d10
+    span:
+    - body
+    - 3739
+    - 4568
+  label: 節錄陳修園先生讀法
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ef024_jc_NaN-d3d11
+    span:
+    - body
+    - 4568
+    - 6059
+  label: 六經定法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ef024_jc_001-d4.h1s1
+    span:
+    - body
+    - 0
+    - 6983
+  label: 卷一之上
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ef024_jc_001-d4d2
+    span:
+    - body
+    - 4
+    - 6983
+  label: 辨太陽病脈證篇上
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ef024_jc_001-d5.h1s1
+    span:
+    - body
+    - 6983
+    - 27009
+  label: 卷一之中
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ef024_jc_001-d5d2
+    span:
+    - body
+    - 6987
+    - 27009
+  label: 辨太陽病脈證篇中
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ef024_jc_001-d6.h1s1
+    span:
+    - body
+    - 27009
+    - 38763
+  label: 卷一之下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ef024_jc_001-d6d2
+    span:
+    - body
+    - 27013
+    - 38763
+  label: 辨太陽病脈證篇下
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ef024_jc_002-d7.h1s1
+    span:
+    - body
+    - 0
+    - 13540
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ef024_jc_002-d7d2
+    span:
+    - body
+    - 2
+    - 13540
+  label: 辨陽明病脈證篇
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ef024_jc_003-d8.h1s1
+    span:
+    - body
+    - 0
+    - 1108
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3ef024_jc_003-d8d2
+    span:
+    - body
+    - 2
+    - 1108
+  label: 辨少陽病脈證篇
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ef024_jc_004-d9.h1s1
+    span:
+    - body
+    - 0
+    - 1325
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ef024_jc_004-d9d2
+    span:
+    - body
+    - 2
+    - 1325
+  label: 辨太陰病脈證篇
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ef024_jc_005-d10.h1s1
+    span:
+    - body
+    - 0
+    - 6262
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3ef024_jc_005-d10d2
+    span:
+    - body
+    - 2
+    - 6262
+  label: 辨少陰病脈證篇
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ef024_jc_006-d11.h1s1
+    span:
+    - body
+    - 0
+    - 7970
+  label: 卷六
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3ef024_jc_006-d11d2
+    span:
+    - body
+    - 2
+    - 7970
+  label: 辨厥陰病脈證篇
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ef024_jc_007-d12.h1s1
+    span:
+    - body
+    - 0
+    - 1059
+  label: 卷七
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR3ef024_jc_007-d12d2
+    span:
+    - body
+    - 2
+    - 1059
+  label: 辨陰陽易差後勞復脈證
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ef024_jc_008-d13.h1s1
+    span:
+    - body
+    - 0
+    - 1578
+  label: 卷八
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR3ef024_jc_008-d13d2
+    span:
+    - body
+    - 2
+    - 1578
+  label: 辨痙濕暍脈證
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3ef024_jc_009-d14.h1s1
+    span:
+    - body
+    - 0
+    - 986
+  label: 卷九
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR3ef024_jc_009-d14d2
+    span:
+    - body
+    - 2
+    - 986
+  label: 辨霍亂病脈證並治法
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3ef024_jc_000-d15.h1s1
+    span:
+    - body
+    - 0
+    - 487
+  label: 跋一
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR3ef024_jc_000-d16.h1s1
+    span:
+    - body
+    - 487
+    - 754
+  label: 跋二
+  type: section
+  level: 1
+hash: sha256:4e94d428db496338d5e8e7f6a231d3fc99386d190d2cc7312ebac45a4e95df5b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
