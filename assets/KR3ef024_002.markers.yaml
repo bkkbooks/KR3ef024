@@ -2052,14 +2052,17 @@ markers:
   - {type: 'tls:seg-end', offset: 4848, content: '', id: KR3ef024_jc_NaN-d3.d11.p2s53_end, seg_type: comm}
   - {type: 'tls:seg', offset: 4848, content: '', id: KR3ef024_jc_NaN-d3.d11.p2s54}
   - {type: punctuation, offset: 4850, content: (, id: KR3ef024_jc_002-bkkpn1086}
+  - {type: voice, offset: 4850, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 4852, content: ), id: KR3ef024_jc_002-bkkpn1087}
   - {type: punctuation, offset: 4852, content: 、, id: KR3ef024_jc_002-bkkpn1088}
   - {type: 'tls:seg', offset: 4852, content: '', id: KR3ef024_jc_NaN-d3.d11.p2s55}
   - {type: punctuation, offset: 4854, content: (, id: KR3ef024_jc_002-bkkpn1089}
+  - {type: voice, offset: 4854, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 4856, content: ), id: KR3ef024_jc_002-bkkpn1090}
   - {type: punctuation, offset: 4856, content: 、, id: KR3ef024_jc_002-bkkpn1091}
   - {type: 'tls:seg', offset: 4856, content: '', id: KR3ef024_jc_NaN-d3.d11.p2s56}
   - {type: punctuation, offset: 4858, content: (, id: KR3ef024_jc_002-bkkpn1092}
+  - {type: voice, offset: 4858, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 4860, content: ), id: KR3ef024_jc_002-bkkpn1093}
   - {type: punctuation, offset: 4860, content: 。, id: KR3ef024_jc_002-bkkpn1094}
   - {type: 'tls:seg-start', offset: 4860, content: '', id: KR3ef024_jc_NaN-d3.d11.p2s57, seg_type: comm, member_ids: [KR3ef024_jc_NaN-d3.d11.p2s57]}
@@ -2170,6 +2173,7 @@ markers:
   - {type: punctuation, offset: 5067, content: 、, id: KR3ef024_jc_002-bkkpn1146}
   - {type: 'tls:seg', offset: 5067, content: '', id: KR3ef024_jc_NaN-d3.d11.p4s34}
   - {type: punctuation, offset: 5067, content: (, id: KR3ef024_jc_002-bkkpn1147}
+  - {type: voice, offset: 5067, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 5069, content: ), id: KR3ef024_jc_002-bkkpn1148}
   - {type: punctuation, offset: 5069, content: 。, id: KR3ef024_jc_002-bkkpn1149}
   - {type: 'tls:seg', offset: 5069, content: '', id: KR3ef024_jc_NaN-d3.d11.p4s35}
@@ -2674,4 +2678,4 @@ markers:
   - {type: punctuation, offset: 6059, content: 。, id: KR3ef024_jc_002-bkkpn1356}
   - {type: xml-element, offset: 6059, content: '', id: KR3ef024_jc_NaN-d3.d11p36_end, name: p, role: close, attrs: {'xml:id': KR3ef024_jc_NaN-d3.d11p36}}
   back: []
-hash: sha256:5112a8fb80829f5a8c6910b7801ba4aeea1c97fc49bb0537e52ae2211bbed5f6
+hash: sha256:16d7faf605ba51a15ede61b5438b26efbcf5affec918f3c1516b4b8cd77fb22b
