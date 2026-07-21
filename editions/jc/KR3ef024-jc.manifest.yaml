@@ -16,7 +16,7 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 1, filename: KR3ef024_001-jc.yaml, hash: 'sha256:2efa336a457c98ec48ba1e6034355c549e0d456a75cfc2d1cdcacee18d041055'}
+  - {seq: 1, filename: KR3ef024_001-jc.yaml, hash: 'sha256:feb9b36364e68cda4186b7aaec90c891c7b7760f1dfed655e03c7f9a9ba876ba'}
   - {seq: 2, filename: KR3ef024_002-jc.yaml, hash: 'sha256:1ba967ac6d8da457f0afe0d3c3c664560a65ab9298161958aa75735038f588ab'}
   - {seq: 3, filename: KR3ef024_003-jc.yaml, hash: 'sha256:8bb12cffab680302bf089e1303810c80ba9bdfd34f57bd27f2d0709973211a96'}
   - {seq: 4, filename: KR3ef024_004-jc.yaml, hash: 'sha256:1c3580753b273ada84967099158abc84b25d475ed776cd165427c25972fc5576'}
@@ -29,7 +29,7 @@ assets:
   - {seq: 11, filename: KR3ef024_011-jc.yaml, hash: 'sha256:2c4aced842bbcbfcc923f5943383596286289fa6ce2fc1c86126749c11f38d24'}
   - {seq: 12, filename: KR3ef024_012-jc.yaml, hash: 'sha256:05f8305ecd6849a0f5d3af516c7708459a0b5ab0d8cb8ee5941917ea6397f6bb'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ef024_001-jc.markers.yaml, hash: 'sha256:12eef2f6d2f2de45846148e0fd0321028f554d241e85b873709d9cf1398ba8c8'}
+  - {seq: 1, role: markers, filename: assets/KR3ef024_001-jc.markers.yaml, hash: 'sha256:7091a7a9b5c0d0b259d234127d3e7aef844443e2647c977a12bdc41428196922'}
   - {seq: 2, role: markers, filename: assets/KR3ef024_002-jc.markers.yaml, hash: 'sha256:fc87ab9fbc0f2613ef81f3aab97848ddc9042e79d22121ffa8d07d73e6e4fb22'}
   - {seq: 3, role: markers, filename: assets/KR3ef024_003-jc.markers.yaml, hash: 'sha256:5bcbdfb6d27a049c53eb43ab7b9b0bbaee6347f3754a07fc5026bc442686ef2a'}
   - {seq: 4, role: markers, filename: assets/KR3ef024_004-jc.markers.yaml, hash: 'sha256:cb39458d2f57bc1ed839e8565081613ddd98c8d62c5ca1aa9939d49a1295a4aa'}
@@ -46,7 +46,7 @@ table_of_contents:
     seq: 1
     marker_id: KR3ef024_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 451
   label: 序
@@ -402,4 +402,4 @@ table_of_contents:
   label: 跋二
   type: section
   level: 1
-hash: sha256:3f5dc8e793c442988932a2f5731a50b5c4483fc628f96c301f90a86717d0fdd7
+hash: sha256:603dc20eecbad3479a8dcba88b1beb4850951fa37425af60bd97b81aacf36a01

@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR3ef024/bkk/v1/markers/1
 seq: 1
 markers:
-  front:
+  body:
   - {type: xml-element, offset: 1, content: '', id: KR3ef024_jc_000-d2p2, name: p, role: open, attrs: {'xml:id': KR3ef024_jc_000-d2p2}}
   - {type: 'tls:seg', offset: 1, content: '', id: KR3ef024_jc_000-d2.p2s1}
   - {type: punctuation, offset: 5, content: ，, id: KR3ef024_jc_001-bkkpn1}
@@ -166,6 +166,5 @@ markers:
   - {type: 'tls:seg', offset: 438, content: '', id: KR3ef024_jc_000-d2.p4s1}
   - {type: substitution, offset: 447, original: 毓, replacement: 育, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20161}}
   - {type: xml-element, offset: 451, content: '', id: KR3ef024_jc_000-d2p4_end, name: p, role: close, attrs: {'xml:id': KR3ef024_jc_000-d2p4}}
-  body: []
   back: []
-hash: sha256:bae15ce360e7edb607fc5caccbf2c0243df5b14c107828946f63f801077728dd
+hash: sha256:826d77101f8f7eba57b2a0b27c3809262f5b7a780a39e659bc74ee09445f9bf7
